@@ -20,6 +20,11 @@
 
 ![next 3](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_204653.jpg)
 
+### How To give name to the site
+ * Step: On the screen you have to click Name your site
+      *  On the Site title you can give the name you want Eg: Midwives Wordpress Demo Training
+         * Then you click on Return to my home
+
 
 
 
