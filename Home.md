@@ -14,7 +14,7 @@
 
 ![next](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_203939.jpg)
              
-
+![next 1](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_204159.jpg)
 
 
 
