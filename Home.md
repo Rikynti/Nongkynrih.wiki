@@ -73,7 +73,7 @@ Steps : How to create Menu for the Pages
 
 ![next 16](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_220428.jpg)
 ![next 17](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_220543.jpg)
-
+![next 17](https://github.com/Rikynti/Nongkynrih/blob/main/IMG20210708221241.jpg)
       
        
 
