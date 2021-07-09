@@ -63,6 +63,8 @@ Steps : How to create Menu for the Pages
         The Menus will appear on the Site.
        
 ![next 13](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_213603.jpg)
+![next 14](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_214048.jpg)
+
 
       
        
