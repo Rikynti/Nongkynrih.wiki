@@ -46,6 +46,7 @@
       * Need to choose a Domain NAME
       * Click on start with a free site
       * Then the screen will show that you have launch the site
+![](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_211734.jpg)
 
 
 Steps : How to create Menu for the Pages
