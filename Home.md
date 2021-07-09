@@ -41,7 +41,7 @@
 
 
 **Steps: Launch your website**
-      * On the Screen one need to click on launch the site
+      * On the Screen once you click on Appearance>Customize,on the screen one need to click on launch the site
       * Confirm your email
       * Need to choose a Domain NAME
       * Click on start with a free site
@@ -50,6 +50,7 @@
 ![next 8](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_211842.jpg)
 ![next 10](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_212840.jpg)
 ![next 11](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_213006.jpg)
+![next 12](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_213102.jpg)
 
 
 
