@@ -41,7 +41,7 @@
 
 ![next 3](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_204653.jpg)
 
-### How To give name to the site
+## How To give name to the site
  * Step: On the screen you have to click Name your site
       *  On the Site title you can give the name you want Eg: Midwives Wordpress Demo Training
          * Then you click on Return to my home
@@ -50,7 +50,7 @@
 
 ![next 5](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_205912.jpg)
 
-### How to Create Pages ,Launch your site and create Menu 
+## How to Create Pages ,Launch your site and create Menu 
 **Steps:  Creating Pages**
            * Go to the Dashboard and click on Add pages
 *            There you can add pages on About, Contact, Home
@@ -88,7 +88,7 @@ Steps : How to create Menu for the Pages
 ![next 14](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_214235.jpg)
 ![next 15](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_214433.jpg)
 
-**How to edit the pages**
+## How to edit the pages
 ** Steps: **Click on Appearnce>Customize> Homepage settings> Any changes you want to edit on the home page if you want to edit> Or Go to the Dashboard 
         Click on Pages>Edit anything you want to keep on the pages.
 
@@ -97,7 +97,8 @@ Steps : How to create Menu for the Pages
 ![next 17](https://github.com/Rikynti/Nongkynrih/blob/main/IMG20210708221241.jpg)
 ![next 17](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_222507.jpg)   
 
-**Glimpse on the Site I created**
+## Glimpse on the Site I created
+
 [https://midwivestraining.wordpress.com/](my website or Blog )
        
 
