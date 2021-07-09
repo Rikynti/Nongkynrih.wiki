@@ -36,14 +36,17 @@
 *            Click on Publish
 ![next 6](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_210340.jpg)
 ![next 6](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_210527.jpg)
+![next 7](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_211044.jpg)
 
 
-Steps: Launch your website
-      On the Screen one need to click on launch the site
-      Confirm your email
-      Need to choose a Domain NAME
-      Click on start with a free site
-      Then the screen will show that you have launch the site
+
+**Steps: Launch your website**
+      * On the Screen one need to click on launch the site
+      * Confirm your email
+      * Need to choose a Domain NAME
+      * Click on start with a free site
+      * Then the screen will show that you have launch the site
+
 
 Steps : How to create Menu for the Pages
         Click on Appearance, then customize, Menu
