@@ -34,6 +34,7 @@
            * Go to the Dashboard and click on Add pages
 *            There you can add pages on About, Contact, Home
 *            Click on Publish
+![next 6](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_210340.jpg)
 
 Steps: Launch your website
       On the Screen one need to click on launch the site
