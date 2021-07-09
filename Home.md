@@ -48,6 +48,7 @@
       * Then the screen will show that you have launch the site
 ![](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_211734.jpg)
 ![next 8](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_211842.jpg)
+![next 10](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_212840.jpg)
 
 
 
