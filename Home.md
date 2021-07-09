@@ -4,11 +4,14 @@
 ## How to start creating the website by following certain steps
 
    * STEPS: Type Wordpress.com in the URL
-            Click on start the website
-            Enter your email address, password and create your account
-            Type Domain name Eg: Midwives wordpress training
-            Select free one
-            Click on start with a free site
+            * Click on start the website
+           *  Enter your email address, password and create your account
+            * Type Domain name Eg: Midwives wordpress training
+            * Select free one
+           *  Click on start with a free site
+
+![wordpress starting](https://github.com/Rikynti/TRIMAI/blob/main/IMG_20210708_203819.jpg)
+
 
              
 
