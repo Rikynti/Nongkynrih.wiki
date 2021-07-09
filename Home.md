@@ -49,6 +49,7 @@
 ![](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_211734.jpg)
 ![next 8](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_211842.jpg)
 ![next 10](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_212840.jpg)
+![next 11](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_213006.jpg)
 
 
 
