@@ -67,6 +67,10 @@ Steps : How to create Menu for the Pages
 ![next 14](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_214235.jpg)
 ![next 15](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_214433.jpg)
 
+**How to edit the pages**
+** Steps: **Click on Appearnce>Customize> Homepage settings> Any changes you want to edit on the home page if you want to edit> Or Go to the Dashboard 
+        Click on Pages>Edit anything you want to keep on the pages.
+
 
       
        
