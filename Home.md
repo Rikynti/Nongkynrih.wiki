@@ -12,7 +12,7 @@
 
 ![wordpress starting](https://github.com/Rikynti/TRIMAI/blob/main/IMG_20210708_203819.jpg)
 
-
+![next](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_203939.jpg)
              
 
 
