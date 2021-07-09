@@ -27,6 +27,8 @@
 
 ![next 4](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_205017%20(1).jpg)
 
+![next 5](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_205912.jpg)
+
 
 
 
