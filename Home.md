@@ -1,3 +1,24 @@
+[Learn how to create website in Wordpress](#Learn-how-to-create-website-in-Wordpress)
+
+[How to start creating the website by following certain steps](#How-to-start-creating-the-website-by-following-certain-steps)
+
+[How To give name to the site](How-To-give-name-to-the-site)
+
+[How to Create Pages ,Launch your site and create Menu ](#How-to-Create-Pages-Launch-your-site-and-create-Menu )
+
+[How to edit the pages](How-to-edit-the-pages)
+
+[Glimpse on the Site I created](Glimpse-on-the-Site-I-created)
+
+
+
+
+
+
+
+
+
+
 # Learn how to create website in Wordpress
     The first thing that one should know that wordpress is the simplest way to create blog or website
 
@@ -74,7 +95,10 @@ Steps : How to create Menu for the Pages
 ![next 16](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_220428.jpg)
 ![next 17](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_220543.jpg)
 ![next 17](https://github.com/Rikynti/Nongkynrih/blob/main/IMG20210708221241.jpg)
-      
+![next 17](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_222507.jpg)   
+
+**Glimpse on the Site I created**
+[https://midwivestraining.wordpress.com/](my website or Blog )
        
 
 
