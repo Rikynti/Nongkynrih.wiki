@@ -29,6 +29,32 @@
 
 ![next 5](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_205912.jpg)
 
+### How to Create Pages ,Launch your site and create Menu 
+**Steps:  Creating Pages**
+           * Go to the Dashboard and click on Add pages
+*            There you can add pages on About, Contact, Home
+*            Click on Publish
+
+Steps: Launch your website
+      On the Screen one need to click on launch the site
+      Confirm your email
+      Need to choose a Domain NAME
+      Click on start with a free site
+      Then the screen will show that you have launch the site
+
+Steps : How to create Menu for the Pages
+        Click on Appearance, then customize, Menu
+        Click on Create New Menu
+        Type on the Menu Name
+        Click on Primary
+        Add the items 
+        The Menus will appear on the Site.
+       
+
+        
+      
+       
+
 
 
 
