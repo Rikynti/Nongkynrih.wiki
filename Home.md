@@ -25,7 +25,7 @@
       *  On the Site title you can give the name you want Eg: Midwives Wordpress Demo Training
          * Then you click on Return to my home
 
-
+![next 4](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_205017%20(1).jpg)
 
 
 
