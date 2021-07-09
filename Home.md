@@ -16,6 +16,8 @@
              
 ![next 1](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_204159.jpg)
 
+![next 2](https://github.com/Rikynti/Nongkynrih/blob/main/IMG_20210708_204338.jpg)
+
 
 
 
